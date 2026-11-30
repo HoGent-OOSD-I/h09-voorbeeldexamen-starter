@@ -16,6 +16,17 @@ public class TheVoiceApp {
         this.invoer = new Scanner(System.in);
     }
 
+    public void start() {
+        toonMenu();
+    }
+
+    public void toonAlleArtiesten() {
+        System.out.println("Overzicht alle artiesten:");
+        for (Stem stem : Stem.values()) {
+            toonArtiestenMetStem(stem);
+        }
+    }
+
     private void toonArtiestenMetStem(Stem stem) {
         // TODO
     }
@@ -27,24 +38,12 @@ public class TheVoiceApp {
     private void toonWinnaar() {
         // TODO
     }
-
     private void laatArtiestVertrekken() {
         // TODO
     }
 
     private Stem geefStem() {
         // TODO
-    }
-
-    public void start() {
-        toonMenu();
-    }
-
-    public void toonAlleArtiesten() {
-        System.out.println("Overzicht alle artiesten:");
-        for (Stem stem : Stem.values()) {
-            toonArtiestenMetStem(stem);
-        }
     }
 
     private void toonMenu() {
